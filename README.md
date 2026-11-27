@@ -1,13 +1,12 @@
 # Please confirm the logic
 
-先找工具，再干活。一个跨平台的 meta-skill：接到新需求先找现成的 skill、插件、MCP 服务器、模板或子代理，排前 3 个让用户挑，装好小范围试一次，再正式做。只用开源免费项目。
+先找工具，再干活。一个跨平台的 skill：接到新需求先找现成的 skill、插件、MCP 服务器、模板或子代理，排前 3 个让用户挑，装好小范围试一次，再正式做。只用开源免费项目。
 
 ## 装到哪里
 
 这个 skill 本身就是一份 `SKILL.md` 说明书，没有代码，复制过去就能用。
 
-- **Muse**：把 `SKILL.md` 复制到 `~/workspace/custom-skills/please-confirm-the-logic/`
-- **Claude Code**：把 `SKILL.md` 复制到 `~/.claude/skills/please-confirm-the-logic/SKILL.md
+- **Muse**：把 `SKILL.md` 复制到 `~/workspace/custom-skills/please-confirm-the-logic/
 
 ## 怎么用
 
