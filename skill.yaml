@@ -1,0 +1,5 @@
+name: please-confirm-the-logic
+title: Please confirm the logic
+description: Before building anything, find the best existing skill, plugin, MCP server, template or subagent for the job, rank the top 3, ask the user to pick one, then install and test it.
+category: Work and knowledge
+include_in_prompt: false
