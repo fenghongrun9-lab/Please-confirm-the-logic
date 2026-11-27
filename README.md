@@ -7,7 +7,9 @@
 这个 skill 本身就是一份 `SKILL.md` 说明书，没有代码，复制过去就能用。
 
 - **Muse**：把 `SKILL.md` 复制到 `~/workspace/custom-skills/please-confirm-the-logic/`
-- **Claude Code**：把 `SKILL.md` 复制到 `~/.claude/skills/please-confirm-the-logic/SKILL.md
+- **Claude Code**：把 `SKILL.md` 复制到 `~/.claude/skills/please-confirm-the-logic/SKILL.md`
+- **Codex**：把 `SKILL.md` 复制到 Codex 的 skills 目录，或用 `npx skills add` 的方式装
+- **Cursor / 其他**：把 `SKILL.md` 复制到对应工具的 skills 目录
 
 ## 怎么用
 
